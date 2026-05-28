@@ -1,0 +1,6 @@
+{
+  "name": "Sri Amman Builders",
+  "description": "A modern, premium construction company website with built-in responsive navigation and an administrative dashboard to manage lands, buildings, projects, and about content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
